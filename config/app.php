@@ -1,0 +1,1 @@
+<?php return ['sms'=>['provider'=>'africastalking','api_key'=>'','username'=>'','sender_id'=>'SLPM'],'whatsapp'=>['phone_number_id'=>'','access_token'=>'','business_account_id'=>''],'ai'=>['gemini_api_key'=>'AQ.Ab8RN6IichQJMWeIKnAkmzzWQpjhDZxkTyDLnmrOAeESiMAtYg']];

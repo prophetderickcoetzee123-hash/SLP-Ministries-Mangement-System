@@ -1,0 +1,7 @@
+# Route all non-file requests through the front controller.
+RewriteEngine On
+RewriteBase /SLP%20Ministries%20Mangement%20System/
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^ index.php [L]

@@ -1,0 +1,13 @@
+{
+  "name": "SLPM Church Portal",
+  "short_name": "SLPM",
+  "description": "Springs of Life Prophetic Ministries — Church Management",
+  "start_url": "/dashboard",
+  "display": "standalone",
+  "background_color": "#0f2044",
+  "theme_color": "#0f2044",
+  "icons": [
+    { "src": "/assets/img/logo.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/assets/img/logo.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

@@ -1,0 +1,16 @@
+# Uploaded files (videos, PDFs, docs) - too large for git, live on server
+assets/uploads/
+
+# Logs & backups
+backups/
+*.log
+
+# OS / editor junk
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.tmp
+
+# Local env overrides (create config/.env.local if needed - never commit secrets)
+.env
+.env.local
