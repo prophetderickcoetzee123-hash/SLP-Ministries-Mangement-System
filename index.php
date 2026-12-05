@@ -1,4 +1,4 @@
-slpmsystem<?php
+<?php
 
 // Front controller - all requests route through here.
 
