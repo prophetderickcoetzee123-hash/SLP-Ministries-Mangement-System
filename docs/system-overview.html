@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Springs of Life Prophetic Ministries — Portal System Overview</title>
+<style>
+  :root{--navy:#10245C;--royal:#173B89;--blue:#2866C9;--gold:#D5B33F;--bg:#F3F5FA;--text:#1a2238;--muted:#6b7590}
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Segoe UI',system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.55}
+  header{background:linear-gradient(135deg,var(--navy),var(--royal));color:#fff;padding:48px 24px;text-align:center}
+  header img{width:90px;height:90px;border-radius:50%;border:3px solid var(--gold);object-fit:cover;margin-bottom:16px}
+  header h1{font-size:1.9rem;letter-spacing:.5px}
+  header p{color:#c9d4f5;margin-top:8px;font-size:1.05rem}
+  .badge{display:inline-block;background:var(--gold);color:var(--navy);font-weight:700;font-size:.75rem;padding:4px 14px;border-radius:20px;margin-top:14px;letter-spacing:1px;text-transform:uppercase}
+  main{max-width:1000px;margin:0 auto;padding:32px 20px 64px}
+  section{margin-bottom:36px}
+  h2{color:var(--navy);font-size:1.3rem;margin-bottom:14px;padding-bottom:8px;border-bottom:3px solid var(--gold);display:inline-block}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px}
+  .card{background:#fff;border-radius:12px;padding:18px;box-shadow:0 4px 14px rgba(16,36,92,.08);border-left:4px solid var(--blue)}
+  .card h3{font-size:.95rem;color:var(--royal);margin-bottom:6px}
+  .card p{font-size:.85rem;color:var(--muted)}
+  .card code{background:#eef1f8;padding:1px 6px;border-radius:4px;font-size:.78rem;color:var(--royal)}
+  .links{background:#fff;border-radius:12px;padding:20px;box-shadow:0 4px 14px rgba(16,36,92,.08)}
+  .links ul{list-style:none;columns:2;column-gap:32px}
+  .links li{padding:6px 0;border-bottom:1px solid #eef1f8;font-size:.88rem}
+  .links a{color:var(--blue);text-decoration:none;font-family:Consolas,monospace;font-size:.82rem}
+  .links a:hover{text-decoration:underline}
+  .tag{display:inline-block;font-size:.68rem;font-weight:700;padding:2px 8px;border-radius:10px;margin-left:6px;vertical-align:middle}
+  .tag.pub{background:#e3f2e9;color:#1d7a3d}
+  .tag.staff{background:#e8edfb;color:var(--royal)}
+  .tag.student{background:#fdf3d7;color:#8a6d00}
+  footer{text-align:center;color:var(--muted);font-size:.8rem;padding:24px}
+  @media(max-width:600px){.links ul{columns:1}}
+</style>
+</head>
+<body>
+<header>
+  <img src="../assets/img/logo.png" alt="Springs of Life logo" onerror="this.style.display='none'">
+  <h1>Springs of Life Prophetic Ministries</h1>
+  <p>Church Management Portal — System Overview</p>
+  <span class="badge">Where Life Gets Better · Otjiwarongo, Namibia</span>
+</header>
+<main>
+
+<section>
+  <h2>System Modules</h2>
+  <div class="grid">
+    <div class="card"><h3>👥 Members & Visitors</h3><p>Central member register with member numbers, visitor CRM (first-time / returning), follow-up tracking, pastoral care records.</p></div>
+    <div class="card"><h3>🎓 GEN12 Academy</h3><p>Student enrolment → approval → portal login. Sequential locked lessons: video (no-skip until 100%) + PDF read-time + 20-question quiz (2 attempts, then blocked).</p></div>
+    <div class="card"><h3>📊 Student Tracking</h3><p>Live board: last login, per-topic video %, verified watch time, quiz scores, marked papers. Auto-alerts Overseer + GEN12 leader after 3 days inactive.</p></div>
+    <div class="card"><h3>🧭 Ministry Lanes</h3><p>Leadership, Discipleship Training, Hospitality, Care, Administration, Outreach, Sunday School, Youth — each with tasks, shifts and reports.</p></div>
+    <div class="card"><h3>📅 Church Life</h3><p>Attendance, calendar, communications, documents, reports, analytics, automation rules, finance giving.</p></div>
+    <div class="card"><h3>🔐 Security</h3><p>Role-based access (Overseer, First Lady, Admin, leaders, members), CSRF protection, audit log on all sensitive actions, forced password change for new students.</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>All Pages &amp; Links</h2>
+  <div class="links"><ul>
+    <li><a href="../login">/login</a> <span class="tag pub">Public</span> Sign in</li>
+    <li><a href="../enroll">/enroll</a> <span class="tag pub">Public</span> Academy enrolment form</li>
+    <li><a href="../welcome">/welcome</a> <span class="tag pub">Public</span> Visitor welcome / check-in</li>
+    <li><a href="../forgot-password">/forgot-password</a> <span class="tag pub">Public</span></li>
+    <li><a href="../reset-password">/reset-password</a> <span class="tag pub">Public</span></li>
+    <li><a href="../dashboard">/dashboard</a> <span class="tag staff">Staff</span> Main dashboard</li>
+    <li><a href="../members">/members</a> <span class="tag staff">Staff</span> Members list</li>
+    <li><a href="../members/create">/members/create</a> <span class="tag staff">Staff</span> Add member</li>
+    <li><a href="../visitors">/visitors</a> <span class="tag staff">Staff</span> Visitors CRM</li>
+    <li><a href="../follow-up">/follow-up</a> <span class="tag staff">Staff</span> Follow-ups</li>
+    <li><a href="../gen12-groups">/gen12-groups</a> <span class="tag staff">Staff</span> GEN12 groups</li>
+    <li><a href="../academy">/academy</a> <span class="tag staff">Staff</span> GEN12 Academy</li>
+    <li><a href="../academy/tracking">/academy/tracking</a> <span class="tag staff">Staff</span> Student tracking board</li>
+    <li><a href="../academy/enrollments">/academy/enrollments</a> <span class="tag staff">Staff</span> Enrolment approvals</li>
+    <li><a href="../academy/manage">/academy/manage</a> <span class="tag staff">Staff</span> Curriculum &amp; uploads</li>
+    <li><a href="../academy/progression-queue">/academy/progression-queue</a> <span class="tag staff">Staff</span> Level progression</li>
+    <li><a href="../leadership">/leadership</a> <span class="tag staff">Staff</span></li>
+    <li><a href="../discipleship-training">/discipleship-training</a> <span class="tag staff">Staff</span></li>
+    <li><a href="../hospitality">/hospitality</a> <span class="tag staff">Staff</span></li>
+    <li><a href="../care">/care</a> <span class="tag staff">Staff</span></li>
+    <li><a href="../administration">/administration</a> <span class="tag staff">Staff</span></li>
+    <li><a href="../outreach">/outreach</a> <span class="tag staff">Staff</span></li>
+    <li><a href="../sunday-school">/sunday-school</a> <span class="tag staff">Staff</span></li>
+    <li><a href="../youth">/youth</a> <span class="tag staff">Staff</span></li>
+    <li><a href="../attendance">/attendance</a> <span class="tag staff">Staff</span></li>
+    <li><a href="../calendar">/calendar</a> <span class="tag staff">Staff</span></li>
+    <li><a href="../communications">/communications</a> <span class="tag staff">Staff</span></li>
+    <li><a href="../pastoral">/pastoral</a> <span class="tag staff">Staff</span></li>
+    <li><a href="../documents">/documents</a> <span class="tag staff">Staff</span></li>
+    <li><a href="../reports">/reports</a> <span class="tag staff">Staff</span></li>
+    <li><a href="../analytics">/analytics</a> <span class="tag staff">Staff</span></li>
+    <li><a href="../automation">/automation</a> <span class="tag staff">Staff</span></li>
+    <li><a href="../finance">/finance</a> <span class="tag staff">Staff</span></li>
+    <li><a href="../notifications">/notifications</a> <span class="tag staff">Staff</span></li>
+    <li><a href="../messages">/messages</a> <span class="tag staff">Staff</span></li>
+    <li><a href="../settings">/settings</a> <span class="tag staff">Staff</span></li>
+    <li><a href="../security">/security</a> <span class="tag staff">Staff</span> Security &amp; audit</li>
+    <li><a href="../search">/search</a> <span class="tag staff">Staff</span> Global search</li>
+    <li><a href="../my-portal">/my-portal</a> <span class="tag student">Student</span> Student dashboard</li>
+    <li><a href="../my-training">/my-training</a> <span class="tag student">Student</span> My Training</li>
+    <li><a href="../my-portal/password">/my-portal/password</a> <span class="tag student">Student</span> Change password</li>
+    <li><a href="../my-portal/giving">/my-portal/giving</a> <span class="tag student">Student</span> My giving</li>
+  </ul></div>
+</section>
+
+<section>
+  <h2>Student Learning Rules</h2>
+  <div class="grid">
+    <div class="card"><h3>🔒 Sequential unlock</h3><p>Topics unlock in order. A topic opens only after the previous topic's quiz is passed AND its video watched 100%.</p></div>
+    <div class="card"><h3>⏩ No forward skip</h3><p>Video cannot be seeked forward until 100% watched. Rewind always allowed; verified watch-time is tracked server-side.</p></div>
+    <div class="card"><h3>📖 PDF gate</h3><p>Quiz unlocks only after the topic's PDF has been read for the required time (Read PDF button on the lesson page).</p></div>
+    <div class="card"><h3>📝 Quiz</h3><p>20 MCQs × 4 options, generated from the topic's PDF. 80% to pass, 2 attempts max. Fail twice → blocked; Overseer/leader notified with contact details.</p></div>
+    <div class="card"><h3>🔓 Unblock</h3><p>Admin / Overseer / First Lady can reset a blocked student's attempts from their Academy learner page.</p></div>
+    <div class="card"><h3>📬 Notifications</h3><p>Failed papers → GEN12 group leader + Overseer (Admin if no leader). 3-day login inactivity → Overseer + group leader.</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>Roles</h2>
+  <div class="links"><ul>
+    <li><strong>Apostolic Overseer</strong> — full access, academy management, approvals</li>
+    <li><strong>First Lady</strong> — overseer-level academy access</li>
+    <li><strong>Administration Leader (Admin)</strong> — approvals, students with no GEN12 leader</li>
+    <li><strong>GEN12 Head Leader</strong> — all GEN12 student progress</li>
+    <li><strong>GEN12 Group Leader</strong> — own group's students, quiz papers, unblock rights via reset</li>
+    <li><strong>Member / Student</strong> — portal: training, giving, certificates</li>
+  </ul></div>
+</section>
+
+</main>
+<footer>Springs of Life Prophetic Ministries · Where Life Gets Better · Authority: Apostolic Overseer — Prophet Derick Coetzee</footer>
+</body>
+</html>
